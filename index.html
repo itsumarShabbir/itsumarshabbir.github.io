@@ -10,7 +10,9 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Umar Shabbir | BS AI Student at UMT Lahore">
 <meta property="og:description" content="Python and C++ learner exploring AI and machine learning. Open to internships.">
-<!-- TODO: after publishing, add <meta property="og:url" content="YOUR_SITE_URL"> and an og:image with a full https image URL -->
+<meta property="og:url" content="https://itsumarshabbir.github.io/">
+<link rel="canonical" href="https://itsumarshabbir.github.io/">
+<!-- TODO: add an og:image with a full https image URL if you want a preview picture when sharing -->
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%237c8cff'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='700' text-anchor='middle' fill='white'%3EUS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -119,6 +121,7 @@ h1{font:700 clamp(2.4rem,6vw,4rem)/1.05 'Space Grotesk',sans-serif;letter-spacin
 .chip.on{background:var(--grad);color:#fff;border:0}
 .cl{margin-top:auto;padding-top:6px;font-weight:600;font-size:.9rem;color:var(--b)}
 .cl:hover{text-decoration:underline}
+.uml{width:100%;max-height:190px;object-fit:contain;background:#1f1f1f;border-radius:12px;border:1px solid var(--bd)}
 .shot{height:120px;border-radius:12px;border:1px dashed var(--bd);display:grid;place-items:center;font:400 .74rem 'JetBrains Mono',monospace;color:var(--mu);background:var(--soft);margin-bottom:6px}
 /* ai */
 .chain{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:22px;font:500 .8rem 'JetBrains Mono',monospace}
@@ -194,8 +197,8 @@ footer .soc{justify-content:center;margin:14px 0}
     <a class="btn" id="cv" href="resume.pdf" target="_blank" rel="noopener noreferrer" hidden>Download CV</a>
    </div>
    <div class="soc">
-    <!-- TODO: replace PASTE_YOUR_GITHUB_URL (3 places in this file) with your GitHub profile link -->
-    <a class="si" href="PASTE_YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg><use href="#gh"/></svg></a>
+    <!-- TODO: replace https://github.com/itsumarShabbir (3 places in this file) with your GitHub profile link -->
+    <a class="si" href="https://github.com/itsumarShabbir" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg><use href="#gh"/></svg></a>
     <a class="si" href="https://www.linkedin.com/in/umar-shabbir-ai" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg><use href="#li"/></svg></a>
     <a class="si" href="mailto:umarshabbir690@gmail.com" aria-label="Send an email"><svg class="s"><use href="#ml"/></svg></a>
    </div>
@@ -289,31 +292,30 @@ footer .soc{justify-content:center;margin:14px 0}
  <section id="projects" class="reveal">
   <div class="sh"><div class="k">05 · Projects</div><h2>Selected <span>projects</span></h2><p>Practical work from my coursework and personal practice. More will be added as I build them.</p></div>
   <div class="filters" id="filters" role="group" aria-label="Project filters">
-   <button class="chip on" data-f="all">All</button><button class="chip" data-f="dld">Digital Logic</button><button class="chip" data-f="cpp">C++</button><button class="chip" data-f="python">Python</button><button class="chip" data-f="web">Web</button>
+   <button class="chip on" data-f="all">All</button><button class="chip" data-f="dld">Digital Logic</button><button class="chip" data-f="cpp">C++</button><button class="chip" data-f="asm">Assembly</button><button class="chip" data-f="python">Python</button><button class="chip" data-f="web">Web</button>
   </div>
   <div class="g2" id="grid">
-   <article class="card" data-c="dld"><span class="when">Digital Logic · CircuitVerse</span><h3>Digital Logic Design Circuits</h3>
-    <p>Digital logic circuits designed and simulated with CircuitVerse, showing practical understanding of logic gates, truth tables and digital circuit concepts.</p>
-    <div class="tags"><span class="tag">CircuitVerse</span><span class="tag">Logic Gates</span><span class="tag">Truth Tables</span></div>
-    <a class="cl" target="_blank" rel="noopener noreferrer" href="https://circuitverse.org/users/438842">View circuits on CircuitVerse →</a></article>
-   <article class="card" data-c="cpp"><span class="when">Coursework · C++</span><h3>C++ Console Logic and Problem Solving</h3>
-    <p>Console-based exercises focused on logical thinking, conditional statements, loops and object-oriented programming fundamentals.</p>
-    <div class="tags"><span class="tag">C++</span><span class="tag">Loops</span><span class="tag">OOP Basics</span></div>
-    <!-- TODO: replace PASTE_CPP_REPO_URL with your repository link -->
-    <a class="cl" target="_blank" rel="noopener noreferrer" href="PASTE_CPP_REPO_URL">View on GitHub →</a></article>
-   <article class="card" data-c="python"><span class="when">Practice · Python</span><h3>Python Programming and Scripts</h3>
-    <p>Python practice and exercises centered on problem solving, readable code and fundamental programming concepts.</p>
-    <div class="tags"><span class="tag">Python</span><span class="tag">Problem Solving</span><span class="tag">Fundamentals</span></div>
-    <!-- TODO: replace PASTE_PYTHON_REPO_URL with your repository link -->
-    <a class="cl" target="_blank" rel="noopener noreferrer" href="PASTE_PYTHON_REPO_URL">View on GitHub →</a></article>
-   <article class="card" data-c="web"><span class="when">Web · Personal</span><h3>Personal Portfolio Website</h3>
-    <p>A responsive personal website built to present my education, skills, projects and professional identity.</p>
-    <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
-    <!-- TODO: replace PASTE_PORTFOLIO_REPO_URL with your repository link -->
-    <a class="cl" target="_blank" rel="noopener noreferrer" href="PASTE_PORTFOLIO_REPO_URL">View source →</a></article>
-   <!-- Placeholder card: appears under "All" and keeps room for future work. Delete it or turn it into a real project. -->
-   <article class="card ph" data-c="all-only"><span class="when">[Coming next]</span><h3>Your next project</h3>
-    <p>[Add a project title, a short description, the technologies used and a link when it is ready.]</p></article>
+<article class="card" data-c="dld"><span class="when">Digital Logic · CircuitVerse</span><h3>Digital Logic Design Circuits</h3>
+ <p>Digital logic circuits designed and simulated with CircuitVerse, showing practical understanding of logic gates, truth tables and digital circuit concepts.</p>
+ <div class="tags"><span class="tag">CircuitVerse</span><span class="tag">Logic Gates</span><span class="tag">Truth Tables</span></div>
+ <a class="cl" target="_blank" rel="noopener noreferrer" href="https://circuitverse.org/users/438842">View circuits on CircuitVerse →</a></article>
+<article class="card" data-c="cpp"><span class="when">OOP (CC-112) · C++</span><h3>Smart Library Book Management System</h3>
+ <p>Menu-driven C++ library system with validated borrow and return operations, controlled stock updates and a UML class design.</p>
+ <a href="assets/smart-library-uml.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the Smart Library UML diagram"><img class="uml" src="assets/smart-library-uml.webp" loading="lazy" alt="UML class diagram of the Book class used in the Smart Library project"></a>
+ <div class="tags"><span class="tag">C++</span><span class="tag">OOP</span><span class="tag">Encapsulation</span><span class="tag">UML</span></div>
+ <a class="cl" target="_blank" rel="noopener noreferrer" href="https://github.com/itsumarShabbir/smart-library-oop">View on GitHub →</a></article>
+<article class="card" data-c="asm"><span class="when">COAL · MIPS Assembly</span><h3>Smart Toll Booth &amp; Register Simulator</h3>
+ <p>MIPS assembly simulator that logs tolls in an array, calculates exempt and paid tariffs, updates bitwise status flags, saves stack frames in subroutines and sorts records in ascending order.</p>
+ <div class="tags"><span class="tag">MIPS</span><span class="tag">Bitwise Logic</span><span class="tag">Stack Frames</span><span class="tag">Bubble Sort</span></div>
+ <a class="cl" target="_blank" rel="noopener noreferrer" href="https://github.com/itsumarShabbir/smart-toll-booth-mips">View on GitHub →</a></article>
+<article class="card" data-c="python"><span class="when">Python · CLI</span><h3>CourseLens: Local Notes Search</h3>
+ <p>Local command-line tool that splits .txt coursework notes into chunks, saves them to index.json and finds matching passages by keyword overlap, showing the exact source file.</p>
+ <div class="tags"><span class="tag">Python</span><span class="tag">JSON</span><span class="tag">Text Indexing</span><span class="tag">CLI</span></div>
+ <a class="cl" target="_blank" rel="noopener noreferrer" href="https://github.com/itsumarShabbir/courselens-notes-search">View on GitHub →</a></article>
+<article class="card" data-c="web"><span class="when">Web · Personal</span><h3>Personal Portfolio Website</h3>
+ <p>A responsive personal website built to present my education, skills, projects and professional identity.</p>
+ <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span></div>
+ <a class="cl" target="_blank" rel="noopener noreferrer" href="https://github.com/itsumarShabbir/itsumarshabbir.github.io">View source →</a></article>
   </div>
  </section>
 
@@ -351,7 +353,7 @@ footer .soc{justify-content:center;margin:14px 0}
    <div class="row" style="justify-content:center;margin-top:12px">
     <a class="btn p" href="mailto:umarshabbir690@gmail.com">Email me</a>
     <a class="btn" href="https://www.linkedin.com/in/umar-shabbir-ai" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-    <a class="btn" href="PASTE_YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <a class="btn" href="https://github.com/itsumarShabbir" target="_blank" rel="noopener noreferrer">GitHub</a>
    </div>
   </div>
   <form id="form" class="card">
@@ -369,7 +371,7 @@ footer .soc{justify-content:center;margin:14px 0}
 <footer>
  <b>Umar Shabbir</b><br>BS Artificial Intelligence Student · UMT Lahore, Pakistan
  <div class="soc">
-  <a class="si" href="PASTE_YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg><use href="#gh"/></svg></a>
+  <a class="si" href="https://github.com/itsumarShabbir" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg><use href="#gh"/></svg></a>
   <a class="si" href="https://www.linkedin.com/in/umar-shabbir-ai" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><svg><use href="#li"/></svg></a>
   <a class="si" href="mailto:umarshabbir690@gmail.com" aria-label="Send an email"><svg class="s"><use href="#ml"/></svg></a>
  </div>
